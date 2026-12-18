@@ -1,0 +1,1627 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* =========================
+   AYNA — VISUAL IDENTITY
+========================= */
+
+:root {
+    --paper: #f5eee8;
+    --rose: #c98791;
+    --rose-light: #ead1d1;
+    --plum: #503344;
+    --sage: #879080;
+    --ink: #392d35;
+    --muted: #82716f;
+    --white: #fffaf6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   WELCOME / HERO
+========================= */
+
+.hero-text {
+    min-height: 530px;
+    padding: 100px 10% 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    background:
+        radial-gradient(circle at 85% 25%, #ead1d1 0, transparent 25%),
+        radial-gradient(circle at 10% 90%, #dce0d5 0, transparent 25%),
+        var(--paper);
+}
+
+.hero-text::before {
+    content: "a little piece of me...";
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    color: var(--rose);
+    transform: rotate(-5deg);
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 11vw, 125px);
+    line-height: 0.9;
+    font-weight: 600;
+    letter-spacing: -4px;
+    color: var(--plum);
+    margin: 0;
+}
+
+.hero-text p {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(23px, 3vw, 34px);
+    color: var(--muted);
+    max-width: 480px;
+    margin-top: 25px;
+}
+
+.hero-text::after {
+    content: "♡";
+    position: absolute;
+    right: 13%;
+    bottom: 65px;
+    font-size: 100px;
+    color: var(--rose);
+    transform: rotate(15deg);
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section {
+    padding: 75px 10%;
+    position: relative;
+}
+
+section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 600;
+    color: var(--plum);
+    margin: 0 0 15px;
+}
+
+section p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--muted);
+    max-width: 650px;
+}
+
+/* =========================
+   ABOUT ME
+========================= */
+
+body > section:first-of-type {
+    background-color: var(--white);
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+body > section:first-of-type h2 {
+    font-size: 65px;
+}
+
+body > section:first-of-type > p:first-of-type {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: var(--rose);
+}
+
+.about-story {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    line-height: 1.8;
+    max-width: 720px;
+    color: var(--ink);
+}
+
+/* =========================
+   INTERESTS AND JOURNAL
+========================= */
+
+#interests,
+#journal,
+#favorites {
+    background-color: var(--paper);
+}
+
+#interests h2,
+#journal h2,
+#favorites h2 {
+    font-style: italic;
+}
+
+#interests::after {
+    content: "things that make life interesting";
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: var(--sage);
+    margin-top: 20px;
+    transform: rotate(-2deg);
+}
+
+/* =========================
+   SCRAPBOOK GALLERY
+========================= */
+
+#gallery {
+    background-color: #eadbd5;
+    padding: 90px 7%;
+    overflow: hidden;
+}
+
+#gallery h2 {
+    font-size: clamp(50px, 7vw, 78px);
+    transform: rotate(-2deg);
+}
+
+#gallery > p {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: var(--plum);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-rows: 250px 250px;
+    gap: 35px;
+    max-width: 950px;
+    margin: 65px auto;
+    align-items: center;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    padding: 10px 10px 35px;
+    background: var(--white);
+    border: 1px solid #e4d6ce;
+    border-radius: 2px;
+    box-shadow: 3px 8px 18px rgba(57, 45, 53, 0.15);
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: rotate(0deg) scale(1.04);
+    z-index: 5;
+}
+
+.gallery-main {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    transform: rotate(-4deg);
+}
+
+.gallery-second {
+    grid-column: 2;
+    grid-row: 1;
+    transform: rotate(4deg);
+}
+
+.gallery-third {
+    grid-column: 2;
+    grid-row: 2;
+    transform: rotate(-3deg);
+}
+
+/* =========================
+   LITTLE SCRAPBOOK DETAILS
+========================= */
+
+#gallery::before {
+    content: "collected moments";
+    position: absolute;
+    top: 30px;
+    right: 9%;
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    color: var(--plum);
+    transform: rotate(5deg);
+}
+
+#gallery::after {
+    content: "♡";
+    position: absolute;
+    bottom: 20px;
+    right: 10%;
+    font-size: 65px;
+    color: var(--rose);
+    transform: rotate(15deg);
+}
+
+/* =========================
+   HOVER AND DETAILS
+========================= */
+
+a {
+    color: var(--plum);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--rose);
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 650px) {
+
+    .hero-text {
+        min-height: 430px;
+        padding: 75px 7%;
+    }
+
+    .hero-text::after {
+        right: 8%;
+        font-size: 65px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px 180px;
+        gap: 18px;
+        margin-top: 45px;
+    }
+
+    .gallery-grid img {
+        padding: 6px 6px 22px;
+    }
+
+    .gallery-main {
+        grid-row: 1 / 3;
+    }
+}
+
+/* WELCOME PAGE: BIG CURSIVE + PHOTO SCRAPS */
+
+.hero-text {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 25px;
+    min-height: 570px;
+    padding: 75px 8%;
+}
+
+.hero-text::before {
+    grid-column: 1;
+    margin-bottom: 0;
+}
+
+.hero-text h1 {
+    grid-column: 1;
+    font-family: 'Caveat', cursive;
+    font-size: clamp(65px, 9vw, 115px);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: 0;
+    color: var(--plum);
+}
+
+.hero-text p {
+    grid-column: 1;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    max-width: 400px;
+}
+
+.hero-text::after {
+    content: "♡";
+}
+
+/* THE LITTLE PHOTO COLLECTION */
+
+.hero-collage {
+    grid-column: 2;
+    grid-row: 1 / 5;
+    min-height: 390px;
+    position: relative;
+}
+
+.hero-collage .scrap {
+    position: absolute;
+    width: 145px;
+    height: 175px;
+    object-fit: cover;
+    padding: 8px 8px 25px;
+    background: #fffaf6;
+    border: 1px solid #e4d6ce;
+    box-shadow: 2px 7px 16px rgba(57, 45, 53, 0.18);
+}
+
+.scrap-one {
+    top: 10px;
+    left: 10px;
+    transform: rotate(-9deg);
+}
+
+.scrap-two {
+    top: 100px;
+    right: 5px;
+    transform: rotate(8deg);
+}
+
+.scrap-three {
+    bottom: 0;
+    left: 55px;
+    transform: rotate(-4deg);
+}
+
+@media (max-width: 650px) {
+    .full-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .full-gallery figure {
+        transform: rotate(-2deg);
+    }
+
+    .gallery-header {
+        padding: 50px 7%;
+    }
+}
+
+/* ABOUT ME — STORY EXPERIENCE */
+
+.about-page {
+    background: var(--paper);
+}
+
+.about-opening {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 100px 8%;
+}
+
+.about-centre {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    background: rgba(255, 250, 246, 0.85);
+    padding: 35px;
+    max-width: 480px;
+}
+
+.about-centre h1 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(65px, 10vw, 110px);
+    color: var(--plum);
+    margin: 5px 0;
+}
+
+.about-centre p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: var(--muted);
+}
+
+.about-centre span {
+    color: var(--rose);
+    font-size: 35px;
+}
+
+.about-photo {
+    position: absolute;
+    width: 190px;
+    height: 230px;
+    padding: 9px 9px 28px;
+    background: var(--white);
+    box-shadow: 0 8px 25px rgba(57, 45, 53, 0.17);
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-one {
+    top: 80px;
+    left: 12%;
+    transform: rotate(-9deg);
+}
+
+.photo-two {
+    top: 90px;
+    right: 12%;
+    transform: rotate(8deg);
+}
+
+.photo-three {
+    bottom: 30px;
+    left: 40%;
+    transform: rotate(-5deg);
+}
+
+.about-page .back-link {
+    position: absolute;
+    top: 25px;
+    left: 8%;
+    z-index: 4;
+}
+
+.about-chapters section {
+    min-height: 430px;
+    padding: 100px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-chapters section:nth-child(even) {
+    background: var(--white);
+    text-align: right;
+    align-items: flex-end;
+}
+
+.about-chapters h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+}
+
+.chapter-label {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: var(--rose);
+}
+
+@media (max-width: 650px) {
+    .about-opening {
+        min-height: 570px;
+    }
+
+    .about-photo {
+        width: 115px;
+        height: 150px;
+    }
+
+    .photo-one {
+        left: 4%;
+        top: 100px;
+    }
+
+    .photo-two {
+        right: 4%;
+        top: 110px;
+    }
+
+    .photo-three {
+        left: 34%;
+        bottom: 20px;
+    }
+
+    .about-centre {
+        padding: 20px;
+    }
+
+    .about-chapters section {
+        min-height: 350px;
+        padding: 70px 8%;
+    }
+}
+/* FLORAL PAGE DECORATION */
+
+.floral-border {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 85px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    pointer-events: none;
+    z-index: 10;
+    font-size: 30px;
+    opacity: 0.85;
+}
+
+.floral-left {
+    left: 8px;
+}
+
+.floral-right {
+    right: 8px;
+}
+
+.floral-border span:nth-child(even) {
+    font-size: 23px;
+    transform: rotate(20deg);
+}
+
+.floral-border span:nth-child(odd) {
+    transform: rotate(-15deg);
+}
+
+/* Keep the flowers away from content on smaller screens */
+
+@media (max-width: 700px) {
+    .floral-border {
+        width: 30px;
+        font-size: 17px;
+        opacity: 0.65;
+    }
+
+    .floral-border span:nth-child(even) {
+        font-size: 14px;
+    }
+}
+
+/* AYNA FLORAL EDITORIAL DESIGN */
+
+body {
+    background-color: #fbf1ed;
+    position: relative;
+}
+
+/* Floral side decorations */
+.floral-side {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 170px;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.95;
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+}
+
+.floral-left {
+    left: 0;
+    background-image: url("image/floral-vine.png");
+    background-position: left top;
+}
+
+.floral-right {
+    right: 0;
+    background-image: url("image/floral-vine.png");
+    background-position: right top;
+    transform: scaleX(-1);
+}
+
+/* Keep the text comfortably between the flowers */
+.about-chapters,
+.about-opening {
+    position: relative;
+    z-index: 3;
+}
+
+.about-chapters {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 35px;
+}
+
+.about-chapters p {
+    line-height: 1.9;
+    margin-bottom: 25px;
+    color: #715b61;
+}
+
+/* Smaller floral borders on phones */
+@media (max-width: 700px) {
+    .floral-side {
+        width: 65px;
+        opacity: 0.65;
+    }
+
+    .about-chapters {
+        padding: 35px 75px;
+    }
+}
+
+/* AYNA LUSH FLORAL BORDERS */
+
+.floral-side {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 190px;
+    pointer-events: none;
+    z-index: 5;
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+}
+
+.floral-left {
+    left: 0;
+    background-image: url("image/floral-left.png");
+    background-position: left top;
+}
+
+.floral-right {
+    right: 0;
+    background-image: url("image/floral-right.png");
+    background-position: right top;
+}
+
+/* Keep your writing above the decoration */
+.about-opening,
+.about-chapters {
+    position: relative;
+    z-index: 6;
+}
+
+/* Mobile adjustment */
+@media (max-width: 700px) {
+    .floral-side {
+        width: 65px;
+        opacity: 0.8;
+    }
+}
+
+/* MY INTERESTS — EDITORIAL SCRAPBOOK */
+
+.interests-editorial {
+    max-width: 1050px;
+    margin: 100px auto;
+    padding: 70px 90px;
+    position: relative;
+}
+
+.interests-editorial h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 6vw, 78px);
+    font-weight: 400;
+    font-style: italic;
+    color: #503344;
+    text-align: left;
+    margin-bottom: 65px;
+}
+
+.interests-editorial p {
+    color: #79636a;
+    font-size: 17px;
+    line-height: 2;
+    max-width: 650px;
+    margin-bottom: 65px;
+}
+
+/* Different paragraph positions */
+
+.interests-editorial p:nth-of-type(1) {
+    margin-left: 5%;
+    max-width: 590px;
+}
+
+.interests-editorial p:nth-of-type(2) {
+    margin-left: 32%;
+    max-width: 580px;
+}
+
+.interests-editorial p:nth-of-type(3) {
+    margin-left: 12%;
+    max-width: 680px;
+}
+
+.interests-editorial p:nth-of-type(4) {
+    margin-left: 29%;
+    max-width: 590px;
+}
+
+.interests-editorial p:nth-of-type(5) {
+    margin-left: 5%;
+    max-width: 650px;
+}
+
+/* Decorative separators */
+
+.interests-editorial p::after {
+    content: "✧";
+    display: block;
+    color: #c98791;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 700px) {
+    .interests-editorial {
+        padding: 40px 65px;
+    }
+
+    .interests-editorial p {
+        margin-left: 0 !important;
+        max-width: 100%;
+        font-size: 15px;
+    }
+}
+
+/* =================================
+   AYNA — SMALL SCRAPBOOK PHOTOS
+================================= */
+
+/* Move the main writing away from the flowers */
+
+.about-content {
+    width: min(900px, calc(100% - 350px));
+    max-width: 900px;
+    margin-left: calc(50% + 35px);
+    transform: translateX(-50%);
+    padding: 40px 35px;
+    box-sizing: border-box;
+}
+
+/* Keep the opening collage in the central area */
+
+.about-opening {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Smaller opening photographs */
+
+.opening-photo-one {
+    width: 125px;
+    height: 165px;
+    left: 13%;
+}
+
+.opening-photo-two {
+    width: 115px;
+    height: 150px;
+    right: 15%;
+}
+
+.opening-photo-three {
+    width: 105px;
+    height: 135px;
+    left: 20%;
+}
+
+.opening-photo-four {
+    width: 120px;
+    height: 155px;
+    right: 20%;
+}
+
+.opening-photo-five {
+    width: 90px;
+    height: 115px;
+    right: 7%;
+}
+
+/* Smaller scrapbook photographs throughout */
+
+.story-image,
+.personality-image,
+.creativity-image {
+    flex: 0 0 210px;
+    max-width: 210px;
+    padding: 8px 8px 24px;
+}
+
+.story-image img,
+.personality-image img,
+.creativity-image img {
+    height: 175px;
+    object-fit: cover;
+}
+
+/* Little pictures inside My Interests */
+
+.interest-image {
+    width: 185px;
+    padding: 8px 8px 24px;
+}
+
+.interest-image img {
+    height: 150px;
+}
+
+.interest-image-small {
+    width: 155px;
+}
+
+/* Dreams photograph */
+
+.dreams-image {
+    width: 48%;
+    max-width: 350px;
+    padding: 8px 8px 24px;
+}
+
+.dreams-image img {
+    height: 190px;
+}
+
+/* Natural handwritten notes */
+
+.handwritten,
+.opening-note,
+.opening-quote,
+.story-image figcaption,
+.personality-image figcaption,
+.creativity-image figcaption,
+.interest-image figcaption,
+.dreams-image figcaption {
+    font-family: 'Kalam', cursive;
+    font-weight: 300;
+    letter-spacing: 0;
+}
+
+/* Give the writing a little more room */
+
+.story-section {
+    margin: 110px 0;
+}
+
+.story-section p:not(.handwritten):not(.section-number) {
+    line-height: 2.1;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 750px) {
+    .about-content {
+        width: calc(100% - 100px);
+        margin: 0 auto;
+        transform: none;
+        padding: 30px 15px;
+    }
+
+    .story-image,
+    .personality-image,
+    .creativity-image {
+        width: 70%;
+        max-width: 210px;
+        margin: auto;
+    }
+
+    .interest-image,
+    .interest-image-small {
+        width: 160px;
+    }
+
+    .dreams-image {
+        width: 75%;
+    }
+}
+
+/* CIRCULAR CAMERA PHOTO COLLAGE */
+
+/* =================================
+   AYNA — CLEAN ABOUT ME OPENING
+================================= */
+
+.circular-opening {
+    position: relative;
+    width: min(100%, 1100px);
+    min-height: 780px;
+    margin: 0 auto;
+    padding: 70px 40px;
+    overflow: hidden;
+}
+
+/* Clear, readable introduction */
+
+.circular-title {
+    position: relative;
+    z-index: 5;
+    width: min(650px, 90%);
+    margin: 30px auto 55px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 250, 246, 0.96);
+}
+
+.circular-title > span:first-child {
+    display: block;
+    font-family: 'Kalam', cursive;
+    font-size: 21px;
+    color: #a66f80;
+    letter-spacing: 0;
+}
+
+.circular-title h1 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(75px, 10vw, 115px);
+    font-weight: 400;
+    color: #744657;
+    margin: 5px 0;
+    line-height: 1;
+}
+
+.circular-title p {
+    font-family: 'Kalam', cursive;
+    font-size: 20px;
+    font-weight: 300;
+    color: #94727c;
+    margin: 10px auto;
+}
+
+.title-flower {
+    display: block;
+    color: #c98791;
+    font-size: 30px;
+}
+
+/* A smaller photo collection BELOW the introduction */
+
+.camera-photo {
+    position: absolute;
+    width: 125px;
+    height: 155px;
+    padding: 8px 8px 23px;
+    background: #fffdf9;
+    border: 1px solid #eee3dc;
+    box-shadow: 0 7px 18px rgba(64, 42, 48, 0.16);
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+
+.camera-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.camera-photo:hover {
+    transform: rotate(0deg) scale(1.06);
+    z-index: 4;
+}
+
+/* Photos arranged around the lower half */
+
+.camera-one {
+    top: 420px;
+    left: 13%;
+    transform: rotate(-7deg);
+}
+
+.camera-two {
+    top: 470px;
+    left: 31%;
+    transform: rotate(5deg);
+}
+
+.camera-three {
+    top: 430px;
+    right: 31%;
+    transform: rotate(-5deg);
+}
+
+.camera-four {
+    top: 475px;
+    right: 13%;
+    transform: rotate(7deg);
+}
+
+.camera-five {
+    top: 610px;
+    left: 22%;
+    transform: rotate(4deg);
+}
+
+.camera-six {
+    top: 610px;
+    right: 22%;
+    transform: rotate(-6deg);
+}
+
+/* Hide the extra photos for now.
+   We can bring them back in another section. */
+
+.camera-seven,
+.camera-eight,
+.camera-nine,
+.camera-ten {
+    display: none;
+}
+
+/* Opening note */
+
+.circular-quote {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    text-align: center;
+    font-family: 'Kalam', cursive;
+    font-size: 21px;
+    color: #a97883;
+}
+
+/* Mobile layout */
+
+@media (max-width: 750px) {
+    .circular-opening {
+        min-height: 750px;
+        padding: 45px 12px;
+    }
+
+    .circular-title {
+        width: 95%;
+        padding: 15px 8px;
+        margin: 20px auto 35px;
+    }
+
+    .circular-title h1 {
+        font-size: 70px;
+    }
+
+    .circular-title p {
+        font-size: 17px;
+    }
+
+    .camera-photo {
+        width: 90px;
+        height: 115px;
+    }
+
+    .camera-one { top: 410px; left: 5%; }
+    .camera-two { top: 465px; left: 29%; }
+    .camera-three { top: 410px; right: 29%; }
+    .camera-four { top: 465px; right: 5%; }
+    .camera-five { top: 590px; left: 18%; }
+    .camera-six { top: 590px; right: 18%; }
+
+    .circular-quote {
+        width: 90%;
+        font-size: 17px;
+    }
+}
+
+/* ABOUT PAGE NAVIGATION */
+
+.about-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    position: relative;
+    z-index: 10;
+}
+
+.about-nav a {
+    font-family: 'Kalam', cursive;
+    font-size: 18px;
+}
+
+/* Keep the opening title clear */
+
+.circular-title {
+    background: rgba(255, 250, 246, 0.97);
+    border-radius: 4px;
+}
+
+/* Opening layout spacing */
+
+.circular-opening {
+    min-height: 800px;
+    padding-top: 45px;
+}
+
+@media (max-width: 750px) {
+    .about-nav {
+        padding: 20px 8%;
+    }
+}
+/* MY GALLERY SCRAPBOOK */
+
+.gallery-preview {
+    position: relative;
+    padding: 100px 7%;
+    background: var(--paper);
+    overflow: hidden;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.gallery-heading span {
+    font-family: 'Kalam', cursive;
+    color: var(--rose);
+    font-size: 18px;
+}
+
+.gallery-heading h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 75px;
+    color: var(--plum);
+    margin: 5px;
+}
+
+.gallery-heading p {
+    color: var(--muted);
+}
+
+.gallery-collage {
+    position: relative;
+    max-width: 950px;
+    height: 440px;
+    margin: auto;
+}
+
+.collage-photo {
+    position: absolute;
+    width: 165px;
+    height: 200px;
+    object-fit: cover;
+    padding: 8px 8px 22px;
+    background: var(--white);
+    box-shadow: 0 8px 20px rgba(57,45,53,.16);
+    transition: transform .3s ease;
+}
+
+.collage-photo:hover {
+    transform: rotate(0deg) scale(1.08);
+    z-index: 5;
+}
+
+.photo-one { top: 25px; left: 5%; transform: rotate(-9deg); }
+.photo-two { top: 100px; left: 23%; transform: rotate(6deg); }
+.photo-three { top: 5px; left: 42%; transform: rotate(-4deg); }
+.photo-four { top: 110px; right: 22%; transform: rotate(8deg); }
+.photo-five { top: 15px; right: 4%; transform: rotate(-7deg); }
+.photo-six { top: 245px; left: 42%; transform: rotate(5deg); }
+
+@media (max-width: 700px) {
+    .gallery-preview { padding: 65px 15px; }
+    .gallery-heading h2 { font-size: 58px; }
+    .gallery-collage { height: 570px; }
+    .collage-photo { width: 115px; height: 145px; }
+    .photo-one { top: 10px; left: 5%; }
+    .photo-two { top: 90px; left: 38%; }
+    .photo-three { top: 190px; left: 5%; }
+    .photo-four { top: 270px; right: 5%; }
+    .photo-five { top: 380px; left: 15%; }
+    .photo-six { top: 400px; right: 10%; }
+}
+
+/* =================================
+   AYNA — FULL GALLERY PAGE
+================================= */
+
+.gallery-header {
+    text-align: center;
+    padding: 75px 20px 45px;
+    position: relative;
+}
+
+.gallery-header .back-link {
+    display: inline-block;
+    margin-bottom: 35px;
+    font-family: 'Kalam', cursive;
+    color: var(--rose);
+    text-decoration: none;
+}
+
+.gallery-header h1 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(55px, 8vw, 90px);
+    font-weight: 400;
+    color: var(--plum);
+    margin: 0;
+}
+
+.gallery-header p {
+    color: var(--muted);
+    font-family: 'Kalam', cursive;
+    font-size: 18px;
+}
+
+/* Gallery arrangement */
+
+.full-gallery {
+    max-width: 1050px;
+    margin: 30px auto 100px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    grid-template-rows: 280px 280px;
+    gap: 55px 65px;
+    align-items: center;
+}
+
+.full-gallery figure {
+    margin: 0;
+    padding: 12px 12px 35px;
+    background: var(--white);
+    box-shadow: 0 10px 25px rgba(57,45,53,.13);
+    transition: transform .3s ease;
+}
+
+.full-gallery figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 240px;
+    object-fit: cover;
+}
+
+.full-gallery figcaption {
+    text-align: center;
+    margin-top: 12px;
+    font-family: 'Kalam', cursive;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.full-gallery figure:nth-child(1) {
+    transform: rotate(-5deg);
+    width: 85%;
+}
+
+.full-gallery figure:nth-child(2) {
+    transform: rotate(4deg);
+    width: 90%;
+    margin-top: 100px;
+}
+
+.full-gallery figure:nth-child(3) {
+    transform: rotate(-3deg);
+    width: 85%;
+    grid-column: 1 / 3;
+    justify-self: center;
+    max-width: 450px;
+}
+
+.full-gallery figure:hover {
+    transform: rotate(0deg) scale(1.04);
+    z-index: 2;
+}
+
+/* Mobile arrangement */
+
+@media (max-width: 650px) {
+    .full-gallery {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding: 25px;
+        margin-top: 10px;
+    }
+
+    .full-gallery figure,
+    .full-gallery figure:nth-child(1),
+    .full-gallery figure:nth-child(2),
+    .full-gallery figure:nth-child(3) {
+        width: 85%;
+        max-width: 330px;
+        margin: 0;
+    }
+
+    .full-gallery figure img {
+        max-height: 260px;
+    }
+}
+
+/* JOURNAL PREVIEW */
+
+.journal-preview {
+    min-height: 520px;
+    padding: 90px 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    background: #f0e3df;
+    overflow: hidden;
+}
+
+.journal-content {
+    max-width: 470px;
+}
+
+.journal-label {
+    font-family: 'Kalam', cursive;
+    font-size: 19px;
+    color: var(--rose);
+}
+
+.journal-content h2 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(60px, 8vw, 95px);
+    color: var(--plum);
+    margin: 15px 0;
+}
+
+.journal-content p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.journal-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    border: 1px solid var(--rose);
+    color: var(--plum);
+    font-family: 'Kalam', cursive;
+    transition: .3s;
+}
+
+.journal-button:hover {
+    background: var(--rose);
+    color: white;
+}
+
+.journal-paper {
+    width: 280px;
+    min-height: 340px;
+    padding: 35px;
+    background: #fffaf6;
+    box-shadow: 5px 12px 25px rgba(57,45,53,.15);
+    transform: rotate(5deg);
+}
+
+.journal-paper span {
+    font-family: 'Kalam', cursive;
+    color: var(--rose);
+}
+
+.journal-paper h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 38px;
+    color: var(--plum);
+}
+
+.journal-paper p {
+    font-family: 'Kalam', cursive;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.journal-heart {
+    display: block;
+    text-align: right;
+    font-size: 35px;
+}
+
+@media (max-width: 650px) {
+    .journal-preview {
+        flex-direction: column;
+        padding: 65px 8%;
+    }
+
+    .journal-paper {
+        width: 240px;
+    }
+}
+
+/* ==============================
+   MY FAVOURITE THINGS — SCRAPBOOK
+============================== */
+
+.favorites-section {
+    background: #f4e8e3;
+    padding: 100px 7%;
+    overflow: hidden;
+}
+
+.favorites-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.favorites-heading span {
+    font-family: 'Kalam', cursive;
+    color: #b77b88;
+    letter-spacing: 2px;
+}
+
+.favorites-heading h2 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(55px, 8vw, 90px);
+    color: #503344;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.favorites-heading p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    line-height: 1.7;
+    margin: auto;
+}
+
+/* COLLAGE */
+
+.favorites-collage {
+    position: relative;
+    max-width: 1000px;
+    min-height: 850px;
+    margin: auto;
+}
+
+/* PHOTO FRAMES */
+
+.favorite-photo {
+    position: absolute;
+    width: 190px;
+    padding: 9px 9px 30px;
+    background: #fffaf6;
+    box-shadow: 0 9px 22px rgba(57,45,53,.16);
+    transition: .35s ease;
+}
+
+.favorite-photo img {
+    width: 100%;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+}
+
+.favorite-photo figcaption {
+    font-family: 'Kalam', cursive;
+    font-size: 14px;
+    color: #80646d;
+    text-align: center;
+    padding-top: 9px;
+}
+
+.favorite-photo:hover {
+    transform: rotate(0deg) scale(1.08);
+    z-index: 10;
+}
+
+/* SCATTERED POSITIONS */
+
+.favorite-one {
+    top: 30px;
+    left: 8%;
+    transform: rotate(-8deg);
+}
+
+.favorite-two {
+    top: 10px;
+    left: 40%;
+    transform: rotate(6deg);
+}
+
+.favorite-three {
+    top: 60px;
+    right: 5%;
+    transform: rotate(-5deg);
+}
+
+.favorite-four {
+    top: 330px;
+    left: 3%;
+    transform: rotate(7deg);
+}
+
+.favorite-five {
+    top: 320px;
+    left: 40%;
+    transform: rotate(-7deg);
+}
+
+.favorite-six {
+    top: 350px;
+    right: 5%;
+    transform: rotate(8deg);
+}
+
+.favorite-seven {
+    bottom: 5px;
+    left: 20%;
+    transform: rotate(-5deg);
+}
+
+.favorite-eight {
+    bottom: 5px;
+    right: 18%;
+    transform: rotate(6deg);
+}
+
+/* HANDWRITTEN NOTES */
+
+.favorite-note {
+    position: absolute;
+    font-family: 'Kalam', cursive;
+    color: #a66f80;
+    font-size: 21px;
+}
+
+.note-one {
+    top: 260px;
+    left: 35%;
+    transform: rotate(-5deg);
+}
+
+.note-two {
+    top: 570px;
+    left: 38%;
+    transform: rotate(4deg);
+}
+
+.note-three {
+    bottom: 0;
+    right: 3%;
+    transform: rotate(-7deg);
+}
+
+.favorites-ending {
+    font-family: 'Kalam', cursive;
+    font-size: 24px;
+    text-align: center;
+    color: #a66f80;
+    margin: 50px auto 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .favorites-collage {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 15px;
+        min-height: auto;
+    }
+
+    .favorite-photo {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        transform: rotate(-3deg);
+    }
+
+    .favorite-photo:nth-of-type(even) {
+        transform: rotate(4deg);
+    }
+
+    .favorite-photo img {
+        height: 135px;
+    }
+
+    .favorite-note {
+        position: relative;
+        inset: auto;
+        text-align: center;
+        grid-column: 1 / -1;
+    }
+}
